@@ -6,7 +6,7 @@ public class Main {
 		//new TestFrame();
 		//new text2();
 		//new Test3();
-		new Test4();
+		new Test10();
 		
 	}
 
